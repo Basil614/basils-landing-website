@@ -1,0 +1,55 @@
+body {
+	background-color: black;
+}
+
+.top {
+	background-color: black;
+}
+	  
+p {
+	color: white;
+	margin: auto;
+}
+
+h1 {
+	color: #ababab;
+	text-align: center;
+	font-size: 50px;
+	margin: auto;
+}
+	  
+h2 {
+    color: #ababab;
+    text-align: center;
+	font-size: 25px;
+	margin: auto;
+}
+
+.button {
+    background: none;
+    border: none;
+	margin: auto;
+    color: #ababab;
+    cursor: pointer;
+	font-size: 30px;
+	display: block;
+	text-decoration: underline;
+}
+
+.button:hover {
+    color: #e8e8e8;
+}
+
+.button:active {
+    color: #858585;
+}
+
+.button-here {
+    background: none;
+    border: none;
+	margin: auto;
+    color: #3f2e0e;
+	font-size: 30px;
+	display: block;
+	text-decoration: underline;
+}
